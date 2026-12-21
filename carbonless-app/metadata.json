@@ -1,0 +1,6 @@
+{
+  "name": "Carbonless — CO2 Emissions Tracking Dashboard",
+  "description": "Real-time CO2 emissions tracking, consumption monitoring, scope breakdown, and predictive sustainability analytics dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
